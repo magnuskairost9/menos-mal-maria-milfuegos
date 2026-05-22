@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>María Milfuegos — Lógica de Uso</title>
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 8.5in; min-height: 11in; margin: 0 auto;
+    background-color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1a1a1a;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { width: 8.5in; min-height: 11in; padding: 0.38in 0.65in; display: flex; flex-direction: column; }
+
+  .ticker { border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; padding: 5px 0; margin-bottom: 18px; overflow: hidden; white-space: nowrap; }
+  .ticker span { font-size: 10px; letter-spacing: 3px; color: #1a1a1a; text-transform: uppercase; }
+
+  .side-band { border-left: 2px solid #1a1a1a; padding-left: 14px; margin-bottom: 16px; }
+  .side-band p { font-size: 10px; letter-spacing: 4px; color: #555; text-transform: uppercase; line-height: 2.2; }
+
+  .deco-center { text-align: center; margin-bottom: 5px; }
+  .deco-center span { font-size: 12px; letter-spacing: 2px; color: #888; }
+
+  .name-box { text-align: center; border: 1px solid #1a1a1a; padding: 14px 16px; margin-bottom: 14px; }
+  .name-box .label { font-size: 10px; letter-spacing: 5px; color: #888; text-transform: uppercase; margin-bottom: 6px; }
+  .name-box .name { font-size: 26px; letter-spacing: 5px; color: #1a1a1a; text-transform: uppercase; font-weight: 700; line-height: 1.2; margin-bottom: 5px; }
+  .name-box .subtitle { font-size: 10px; letter-spacing: 4px; color: #555; text-transform: uppercase; }
+
+  .main-title { text-align: center; font-size: 12px; letter-spacing: 5px; font-weight: 700; color: #1a1a1a; text-transform: uppercase; line-height: 2; margin-bottom: 4px; }
+
+  .divider { text-align: center; margin: 10px 0; }
+  .divider span { font-size: 11px; letter-spacing: 3px; color: #888; }
+
+  .two-col { display: flex; gap: 0; margin-bottom: 12px; border: 1px solid #1a1a1a; }
+  .two-col .col { flex: 1; padding: 14px; font-size: 11px; letter-spacing: 1.2px; color: #1a1a1a; line-height: 1.95; text-transform: uppercase; }
+  .two-col .col:first-child { border-right: 1px solid #1a1a1a; }
+
+  .body-text { font-size: 11px; letter-spacing: 1.3px; color: #1a1a1a; line-height: 1.95; text-transform: uppercase; margin-bottom: 12px; }
+
+  .section-divider { background-color: #1a1a1a; padding: 11px 14px; text-align: center; margin: 12px 0; display: flex; align-items: center; justify-content: space-between; }
+  .section-divider .section-label { font-size: 10px; letter-spacing: 5px; color: #aaaaaa; text-transform: uppercase; }
+  .section-divider .section-title { font-size: 15px; letter-spacing: 6px; color: #ffffff; text-transform: uppercase; font-weight: 700; }
+
+  .highlight-box { border: 1px solid #1a1a1a; padding: 12px; text-align: center; margin: 12px 0; }
+  .highlight-box p { font-size: 11px; letter-spacing: 3.5px; font-weight: 700; color: #1a1a1a; text-transform: uppercase; line-height: 2; }
+
+  .quote-box { border-left: 4px solid #1a1a1a; padding: 10px 14px; margin: 12px 0; }
+  .quote-box p { font-size: 12px; letter-spacing: 2.5px; font-weight: 700; color: #1a1a1a; text-transform: uppercase; line-height: 2; }
+
+  .closing-text { text-align: center; font-size: 11px; letter-spacing: 2px; color: #555; text-transform: uppercase; line-height: 2.3; margin: 10px 0 14px; }
+
+  .footer { margin-top: auto; background-color: #1a1a1a; padding: 11px; text-align: center; }
+  .footer p { font-size: 10px; letter-spacing: 5px; color: #ffffff; text-transform: uppercase; font-weight: 700; }
+
+  @media print { body { margin: 0; } .page { page-break-after: always; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="ticker">
+    <span>Fotografía &nbsp;/&nbsp; Memoria &nbsp;/&nbsp; Identidad &nbsp;/&nbsp; Archivo &nbsp;/&nbsp; Cine &nbsp;/&nbsp; Fotografía &nbsp;/&nbsp; Memoria &nbsp;/&nbsp; Identidad &nbsp;/&nbsp; Archivo &nbsp;/&nbsp; Cine &nbsp;/&nbsp; Fotografía</span>
+  </div>
+  <div class="side-band">
+    <p>La memoria. La intimidad. El vínculo. La mirada. Lo cotidiano. La memoria. La intimidad. El vínculo.</p>
+  </div>
+  <div class="deco-center"><span>✦ &nbsp; ✦ &nbsp; ✦</span></div>
+  <div class="name-box">
+    <p class="label">.ೃ࿐ &nbsp; semblanza &nbsp; ✦</p>
+    <p class="name">MARÍA MILFUEGOS</p>
+    <p class="subtitle">✦ &nbsp; TOCUMBO, MICHOACÁN &nbsp;·&nbsp; LA CONSTI, ZAPOPAN &nbsp; ✦</p>
+  </div>
+  <h1 class="main-title">FOTOGRAFÍA ANÁLOGA &nbsp;·&nbsp; ESCRITURA &nbsp;·&nbsp; CINE</h1>
+  <div class="divider"><span>⋆———✧◦♚◦✧———⋆</span></div>
+  <div class="two-col">
+    <div class="col">De sangre de la tierra de los paleteros. Trabaja con fotografía análoga, escritura y cine dentro de contextos contemporáneos. Sus procesos documentales y audiovisuales exploran la relación entre memoria e identidad. Hace hablar a la intimidad. A través de sus obras puedes ver el amor por todas sus relaciones.</div>
+    <div class="col">Capta la cotidianidad —sin caer en romantizarla— como archivo del viaje de estar viva. Habla de sus vínculos, habla sobre la mirada, habla sobre el momento, la contemplación y los afectos. Su obra es una atmósfera íntima, un abrazo. A través de la foto análoga, guarda la luz del momento para cuando está oscuro y necesitas volver a verla.</div>
+  </div>
+  <div class="section-divider">
+    <span class="section-label">✦ &nbsp; pieza &nbsp; ✦</span>
+    <span class="section-title">LÓGICA DE USO</span>
+    <span class="section-label">✦ &nbsp; instalación &nbsp; ✦</span>
+  </div>
+  <div class="quote-box">
+    <p>Lo esencial: aquello que permanece<br>cuando todo lo demás desaparece.<br>El cuerpo. La presencia.</p>
+  </div>
+  <p class="body-text">La instalación transforma la pasarela en un espacio reactivo donde la tecnología funciona como una extensión de quienes la atraviesan. Las partículas se activan únicamente a través de la presencia humana, convirtiendo cada trayecto en una intervención irrepetible.</p>
+  <div class="highlight-box">
+    <p>_LO ESENCIAL NO COMO OBJETO O CONSUMO_<br>SINO COMO EXISTENCIA: EL INDIVIDUO COMO CENTRO<br>GENERADOR DE MOVIMIENTO, ENERGÍA Y TRANSFORMACIÓN</p>
+  </div>
+  <p class="body-text">La interacción entre cuerpo, luz y datos crea una atmósfera orgánica donde lo digital adquiere cualidades casi vivas — evidenciando que incluso dentro de sistemas tecnológicos complejos, la presencia humana continúa siendo el núcleo que da sentido a la experiencia.</p>
+  <div class="divider"><span>⋆———✧◦♚◦✧———⋆</span></div>
+  <p class="closing-text">.ೃ࿐ Guardar la luz del momento<br>para cuando está oscuro<br>y necesitas volver a verla<br>y recordarla. .ೃ࿐</p>
+  <div class="deco-center"><span>✦ &nbsp; ✦ &nbsp; ✦</span></div>
+  <div class="footer"><p>MENOS MAL &nbsp;✦&nbsp; VISUAL NEGATIVO x EXUVIA &nbsp;✦&nbsp; ZAPOPAN, JALISCO</p></div>
+</div>
+</body>
+</html>
